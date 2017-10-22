@@ -157,7 +157,14 @@ Update the app.js with the following:
     );
 
 
-Start the application:
+### Start the application
+To start the application update the package.json file with start element:
+
+    "scripts": {
+        "start": "webpack-dev-server"
+    },
+ 
+In the terminal run the following command to start the application:
 
     yarn start --watch
 
