@@ -38,7 +38,21 @@ Check of this link: https://webpack.js.org
 
     yarn add webpack webpack-dev-server path
 
-  
+After the installation you will see a yarn.lock and yarn.error file and node_modules folder presented in your project folder. 
+Create a Webpack configuration file in the project folder:
+
+    touch webpack.config.js
+
+### Install Bable
+Bable is a JavaScript compiler. The reason for installing Bable is to be able to use the lates JavaScript syntax right now without waiting for browser support.
+ 
+    yarn add babel-loader babel-core babel-present-es2017 babel-present-react --dev
+
+After installation of those packages, you need to create babel configuration file in your project directory.
+
+    touch .babelrc
+
+
 ## Native Model
 
 ## Main views
