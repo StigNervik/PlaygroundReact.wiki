@@ -60,6 +60,7 @@ Check of this link: https://webpack.js.org
     yarn add webpack webpack-dev-server path
 
 Install the webpack plugin that simplifies the creation of html files to serve your webpack bundels.
+    
     yarn add html-webpack-plugin
 
 After the installation you will see a yarn.lock and yarn.error file and node_modules folder presented in your project folder. 
