@@ -116,11 +116,47 @@ Type in the following in the configuration file:
 Checkout the following link for more information:
 https://babeljs.io
 
-### First react file
+### Main react file 
 
 Install the react and react-dom packages in your application.
 
-   yarn add react react-dom 
+    yarn add react react-dom
+
+Create the main file for the React application App.jsx
+Create the file from the terminal:
+
+    touch App.jsx
+
+Open the App.jsx in an editor and type in the following:
+
+    import React from 'react';
+    import { Component } from 'react';
+
+    export class App extends Component {
+        render() {
+            return (
+            <div>
+                <h1>Playground {name}</h1>
+            </div>
+            );
+        }
+    }
+
+Update the app.js with the following:
+
+    import React from 'react';
+    import ReactDOM from 'react-dom';
+    import App from './App.jsx';
+
+    ReactDOM.render(
+        <App name="Goodness kayode" />,
+        document.getElementById('root')
+    );
+
+
+Start the application:
+
+    yarn start --watch
 
 
 
