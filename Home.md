@@ -99,7 +99,7 @@ Type in the following in webpack.config.js file:
 ### Install Babel
 Babel is a JavaScript compiler. The reason for installing Babel is to be able to use the latest JavaScript syntax right now without waiting for browser support.
  
-    yarn add babel-loader babel-core babel-present-es2017 babel-present-react --dev
+    yarn add babel-loader babel-core babel-preset-es2017 babel-preset-react --dev
 
 After installation of those packages, you need to create babel configuration file in your project directory.
 
