@@ -34,6 +34,7 @@ Webpack allows you to develop JavaScript application in a modular way.
 > When webpack processes your application, it recursively builds a dependency graph that includes every module 
 > your application needs, then packages all of those modules into a small number of bundles - often only one - to
 > be loaded by the browser.
+Check of this link: https://webpack.js.org
 
     yarn add webpack webpack-dev-server path
 
