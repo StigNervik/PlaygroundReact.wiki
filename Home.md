@@ -95,8 +95,8 @@ Type in the following in webpack.config.js file:
     }
     
 
-### Install Bable
-Bable is a JavaScript compiler. The reason for installing Bable is to be able to use the lates JavaScript syntax right now without waiting for browser support.
+### Install Babel
+Babel is a JavaScript compiler. The reason for installing Babel is to be able to use the latest JavaScript syntax right now without waiting for browser support.
  
     yarn add babel-loader babel-core babel-present-es2017 babel-present-react --dev
 
@@ -125,9 +125,11 @@ Install the react and react-dom packages in your application.
 Create the main file for the React application App.jsx
 Create the file from the terminal:
 
-    touch App.jsx
+    mkdir components
+    cd components 
+    touch App.js
 
-Open the App.jsx in an editor and type in the following:
+Open the App.js in an editor and type in the following:
 
     import React from 'react';
     import { Component } from 'react';
@@ -146,10 +148,10 @@ Update the app.js with the following:
 
     import React from 'react';
     import ReactDOM from 'react-dom';
-    import App from './App.jsx';
+    import App from './components/App.js';
 
     ReactDOM.render(
-        <App name="Goodness kayode" />,
+        <App name="React" />,
         document.getElementById('root')
     );
 
