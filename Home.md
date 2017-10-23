@@ -51,6 +51,50 @@ The index.html shall have the following content:
       </body>
     </html>
 
+### Install React packages
+Install the react and react-dom packages in your application.
+
+    yarn add react react-dom
+
+Create the source folder and the index.js file:
+
+    mkdir src
+    cd src
+    touch index.js
+
+The index.js file shall have the following content:
+
+    import React from 'react';
+    import ReactDOM from 'react-dom';
+    import App from './components/App.js';
+
+    ReactDOM.render(
+        <App name="React" />,
+        document.getElementById('app')
+    );
+
+Create the components folder and the main react file App.js:
+
+    mkdir components
+    cd components
+    touch App.js
+    
+The App.js shall have the following content:
+
+    import React from 'react';
+    import { Component } from 'react';
+
+    export class App extends Component {
+        render() {
+            return (
+            <div>
+                <h1>Playground {name}</h1>
+            </div>
+            );
+        }
+    }
+    
+
 ### Install Webpack
 Webpack allows you to develop JavaScript application in a modular way.
 > When webpack processes your application, it recursively builds a dependency graph that includes every module 
@@ -71,32 +115,33 @@ Create a Webpack configuration file in the project folder:
 
 Type in the following in webpack.config.js file:
 
-    const path = require('path');
-
-    const HtmlWebpackPlugin = require('html-webpack-plugin');
-    const HtmlWebpackPluginConfig = new HtmlWebpackPlugin({
-        template: './src/app.html',
-        filename: 'app.html',
-        inject: 'body'
-    })
     module.exports = {
-        entry: './src/app.js',
-        output: {
-            path: './bin',
-            filename: 'app.bundle.js'
-        },
-        module: {
-            loaders: [
-                { test: /\.js$/, loader: 'babel-loader', exclude: /node_modules/ },
-                { test: /\.jsx$/, loader: 'babel-loader', exclude: /node_modules/ }
-            ]
-        }
+      entry: [
+        'webpack-dev-server/client?http://localhost:8080',
+        'webpack/hot/only-dev-server',
+        './src/index.js'
+      ],
+      module: {
+        loaders: [{
+          test: /\.jsx?$/,
+          exclude: /node_modules/,
+          loader: 'react-hot-loader!babel-loader'
+      }]
+      },
+      resolve: {
+        extensions: ['*', '.js', '.jsx']
+      },
+      output: {
+        path: __dirname + '/dist',
+        publicPath: '/',
+        filename: 'bundle.js'
+      },
+      devServer: {
+        contentBase: './dist',
+        hot: true
+      }
     };
-
-    plugins: [HtmlWebpackPluginConfig]
-    }
     
-
 ### Install Babel
 Babel is a JavaScript compiler. The reason for installing Babel is to be able to use the latest JavaScript syntax right now without waiting for browser support.
  
@@ -118,44 +163,7 @@ Type in the following in the configuration file:
 Checkout the following link for more information:
 https://babeljs.io
 
-### Main react file 
 
-Install the react and react-dom packages in your application.
-
-    yarn add react react-dom
-
-Create the main file for the React application App.jsx
-Create the file from the terminal:
-
-    mkdir components
-    cd components 
-    touch App.js
-
-Open the App.js in an editor and type in the following:
-
-    import React from 'react';
-    import { Component } from 'react';
-
-    export class App extends Component {
-        render() {
-            return (
-            <div>
-                <h1>Playground {name}</h1>
-            </div>
-            );
-        }
-    }
-
-Update the index.js with the following:
-
-    import React from 'react';
-    import ReactDOM from 'react-dom';
-    import App from './components/App.js';
-
-    ReactDOM.render(
-        <App name="React" />,
-        document.getElementById('root')
-    );
 
 
 ### Start the application
