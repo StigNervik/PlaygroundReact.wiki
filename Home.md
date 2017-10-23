@@ -26,28 +26,29 @@ Create a project directory and run ini to create the package.json file:
     mkdir playground-react
     cd playground-react
     yarn init
+
 When running the init command you will be asked some questions that will be input to the package file. 
 Feel free to type in what you want, you can update the package.json after the installation if you like.
 
-### Create main application files
-Create the main application files:
+Create the distribution folder and the index.html file
 
-    mkdir src
-    cd src
-    touch app.html app.js
+    mkdir dist
+    cd dist
+    touch index.html
 
-Open the app.html file and type in the following:
+The index.html shall have the following content:
 
     <!DOCTYPE html>
-    <html lang="en">
-        <head>
-            <title>React playground</title>
-            <meta charset="utf-8">
-            <meta content="author" description="Playground to learn React">
-        </head>
-        <body>
-            <div id="app"></div>
-        </body>
+    <html>
+      <head>
+        <title>React playground</title>
+        <meta charset="utf-8">
+        <meta content="author" description="Playground to learn React">
+      </head>
+      <body>
+        <div id="app"></div>
+        <script src="bundle.js"></script>
+      </body>
     </html>
 
 ### Install Webpack
@@ -145,7 +146,7 @@ Open the App.js in an editor and type in the following:
         }
     }
 
-Update the app.js with the following:
+Update the index.js with the following:
 
     import React from 'react';
     import ReactDOM from 'react-dom';
