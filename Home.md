@@ -20,6 +20,7 @@ You´ll need to have Node >= 6.11.0 on your machine to run React.
 A simple way to get started with React is by installing the Create React App package.
 
 Start by opening a terminal/console.
+
     yarn install -g create-react-app
     create-react-app playground-react
     cd playground-react
