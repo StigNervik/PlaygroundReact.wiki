@@ -31,19 +31,32 @@ Babel is a JavaScript compiler. The reason for installing Babel is to be able to
 
 https://babeljs.io/
 
-Start by opening a terminal/console.
+Start by opening a terminal/console.We name the application playground-react, since this is a project for learning react.  
 
     yarn global add create-react-app
     create-react-app playground-react
     cd playground-react
     yarn start
 
+Then we have that project up and running.  
+Add some folders to the src (source) folder to get better project structure.
 
+    mkdir components
+    mkdir styles
+    mkdir test
+    mkdir core
+    mkdir images
 
+Open the project in a IDE, I prefer Atom (https://atom.io/), but other IDE like Visual Studio Code will work fine. 
+
+## Main views
 
 
 ## Native Model
 
-## Main views
+
+
+
+
 
 
