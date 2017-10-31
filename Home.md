@@ -16,11 +16,26 @@ To install npm: https://www.npmjs.com
 To install nodejs: https://nodejs.org/en/
 You´ll need to have Node >= 6.11.0 on your machine to run React.
 
-## Setup the react project
-A simple way to get started with React is by installing the Creact React App package. In this playgroud project we are going to Yarn, Babel and Webpack to create the React application.
+## Create the react project
+A simple way to get started with React is by installing the Create React App package.
 
-### Create a project
 Start by opening a terminal/console.
+    yarn install -g create-react-app
+    create-react-app playground-react
+    cd playground-react
+    yarn start
+
+
+
+
+
+## Native Model
+
+## Main views
+
+
+
+
 Create a project directory and run ini to create the package.json file:  
 
     mkdir playground-react
@@ -178,9 +193,3 @@ In the terminal run the following command to start the application:
     yarn start --watch
 
 
-
-
-
-## Native Model
-
-## Main views
