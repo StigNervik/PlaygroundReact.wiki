@@ -24,9 +24,11 @@ Webpack allows you to develop JavaScript application in a modular way.
 > When webpack processes your application, it recursively builds a dependency graph that includes every module 
 > your application needs, then packages all of those modules into a small number of bundles - often only one - to
 > be loaded by the browser.
+
 https://webpack.js.org
 
 Babel is a JavaScript compiler. The reason for installing Babel is to be able to use the latest JavaScript syntax right now without waiting for browser support.
+
 https://babeljs.io/
 
 Start by opening a terminal/console.
