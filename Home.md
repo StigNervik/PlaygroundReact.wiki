@@ -48,6 +48,14 @@ Add some folders to the src (source) folder to get better project structure.
     mkdir images
 
 Open the project in a IDE, I prefer Atom (https://atom.io/), but other IDE like Visual Studio Code will work fine. 
+Edit the index.html and change the title to Playground react.
+Move the App.js from src to src/components:
+    
+    mv App.js components
+
+Move the App.css from src to src/styles:
+
+    mv App.css styles
 
 ## Main views
 
