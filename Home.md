@@ -60,7 +60,25 @@ Move the App.css from src to src/styles:
 ## Model
 See Playground repository for an UML description of the model of the application.
 
+Create the core classes for the native model. 
 
+The Unit and UnitFactory will be the core classes.
+An Unit can have states like alarm, fault, disablement, ON or OFF. 
+An Unit can have relations to other units,
+a sort of grouping other units that can be used for activation.
+An unit will have properties like name and unique unit id 
+(used for identification and look ups in collections).
+
+The UnitFactory class will create, collect, update and delete units.
+Create the Unit and UnitFactory class in core directory:
+   
+    touch unit.js
+    touch unitdirectory.js
+
+
+     
+  
+   
 
 
 
