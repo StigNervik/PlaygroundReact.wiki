@@ -57,10 +57,10 @@ Move the App.css from src to src/styles:
 
     mv App.css styles
 
-## Main views
+## Model
+See Playground repository for an UML description of the model of the application.
 
 
-## Native Model
 
 
 
