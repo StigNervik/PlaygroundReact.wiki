@@ -83,7 +83,16 @@ Install the Mocha library (https://mochajs.org/) and the Chai assertion library 
     yarn add mocha --dev
     yarn add chai --dev
 
-       
+Add a test file for the Unit and UnitFactory class in the src/test directory:
+
+    touch unit.test.js
+    touch unitfactory.test.js
+
+Update the test script in package.json file:
+
+    "test": "mocha --compilers ./src/test/*.test.js",
+     
+    
   
    
 
