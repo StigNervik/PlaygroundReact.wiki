@@ -70,10 +70,18 @@ An unit will have properties like name and unique unit id
 (used for identification and look ups in collections).
 
 The UnitFactory class will create, collect, update and delete units.
-Create the Unit and UnitFactory class in core directory:
+Create the Unit and UnitFactory class in src/core directory:
    
+    
     touch unit.js
     touch unitdirectory.js
+
+## Test
+When learning a new programming language or a framework it is wise to use test driven driven development, well it always wise to write unit test. Use unit test to verify functionality and it can also be used to test scaling.
+Install the Mocha library (https://mochajs.org/) and the Chai assertion library (http://chaijs.com/) for writing unit tests:
+  
+   
+
 
 
      
