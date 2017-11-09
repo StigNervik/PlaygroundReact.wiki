@@ -33,7 +33,7 @@ https://babeljs.io/
 
 Start by opening a terminal/console.We name the application playground-react, since this is a project for learning react.  
 
-    yarn global add create-react-app
+    sudo yarn global add create-react-app
     create-react-app playground-react
     cd playground-react
     yarn start
