@@ -74,7 +74,7 @@ Create the Unit and UnitFactory class in src/core directory:
    
     
     touch unit.js
-    touch unitdirectory.js
+    touch unitfactory.js
 
 ## Test
 When learning a new programming language or a framework it is wise to use test driven driven development, well it always wise to write unit test. Use unit test to verify functionality and it can also be used to test scaling.
