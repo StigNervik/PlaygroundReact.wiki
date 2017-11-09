@@ -80,6 +80,9 @@ Create the Unit and UnitFactory class in src/core directory:
 When learning a new programming language or a framework it is wise to use test driven driven development, well it always wise to write unit test. Use unit test to verify functionality and it can also be used to test scaling.
 Install the Mocha library (https://mochajs.org/) and the Chai assertion library (http://chaijs.com/) for writing unit tests:
 
+    yarn add --dev jest
+    yarn add --dev babel-jest
+
     yarn add mocha --dev
     yarn add chai --dev
 
